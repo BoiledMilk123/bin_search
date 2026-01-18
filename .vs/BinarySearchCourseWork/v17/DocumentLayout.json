@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\BinarySearchCourseWork\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5952C514-5052-46B5-92CA-5140A7F5228F}|BinarySearchCourseWork\\BinarySearchCourseWork.csproj|c:\\users\\user\\source\\repos\\binarysearchcoursework\\binarysearchcoursework\\forms\\infoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5952C514-5052-46B5-92CA-5140A7F5228F}|BinarySearchCourseWork\\BinarySearchCourseWork.csproj|solutionrelative:binarysearchcoursework\\forms\\infoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5952C514-5052-46B5-92CA-5140A7F5228F}|BinarySearchCourseWork\\BinarySearchCourseWork.csproj|c:\\users\\user\\source\\repos\\binarysearchcoursework\\binarysearchcoursework\\forms\\visualizerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5952C514-5052-46B5-92CA-5140A7F5228F}|BinarySearchCourseWork\\BinarySearchCourseWork.csproj|solutionrelative:binarysearchcoursework\\forms\\visualizerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5952C514-5052-46B5-92CA-5140A7F5228F}|BinarySearchCourseWork\\BinarySearchCourseWork.csproj|c:\\users\\user\\source\\repos\\binarysearchcoursework\\binarysearchcoursework\\forms\\visualizerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5952C514-5052-46B5-92CA-5140A7F5228F}|BinarySearchCourseWork\\BinarySearchCourseWork.csproj|solutionrelative:binarysearchcoursework\\forms\\visualizerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5952C514-5052-46B5-92CA-5140A7F5228F}|BinarySearchCourseWork\\BinarySearchCourseWork.csproj|c:\\users\\user\\source\\repos\\binarysearchcoursework\\binarysearchcoursework\\forms\\inputform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5952C514-5052-46B5-92CA-5140A7F5228F}|BinarySearchCourseWork\\BinarySearchCourseWork.csproj|solutionrelative:binarysearchcoursework\\forms\\inputform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5952C514-5052-46B5-92CA-5140A7F5228F}|BinarySearchCourseWork\\BinarySearchCourseWork.csproj|c:\\users\\user\\source\\repos\\binarysearchcoursework\\binarysearchcoursework\\realizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5952C514-5052-46B5-92CA-5140A7F5228F}|BinarySearchCourseWork\\BinarySearchCourseWork.csproj|solutionrelative:binarysearchcoursework\\realizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VisualizerForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BinarySearchCourseWork\\BinarySearchCourseWork\\Forms\\VisualizerForm.cs",
+              "RelativeDocumentMoniker": "BinarySearchCourseWork\\Forms\\VisualizerForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BinarySearchCourseWork\\BinarySearchCourseWork\\Forms\\VisualizerForm.cs",
+              "RelativeToolTip": "BinarySearchCourseWork\\Forms\\VisualizerForm.cs",
+              "ViewState": "AQIAAGsAAAAAAAAAAIAxwIUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T19:15:08.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VisualizerForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BinarySearchCourseWork\\BinarySearchCourseWork\\Forms\\VisualizerForm.cs",
+              "RelativeDocumentMoniker": "BinarySearchCourseWork\\Forms\\VisualizerForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BinarySearchCourseWork\\BinarySearchCourseWork\\Forms\\VisualizerForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]",
+              "RelativeToolTip": "BinarySearchCourseWork\\Forms\\VisualizerForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-09T20:39:43.379Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InputForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BinarySearchCourseWork\\BinarySearchCourseWork\\Forms\\InputForm.cs",
+              "RelativeDocumentMoniker": "BinarySearchCourseWork\\Forms\\InputForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BinarySearchCourseWork\\BinarySearchCourseWork\\Forms\\InputForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]",
+              "RelativeToolTip": "BinarySearchCourseWork\\Forms\\InputForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T17:58:05.26Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Realizer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BinarySearchCourseWork\\BinarySearchCourseWork\\Realizer.cs",
+              "RelativeDocumentMoniker": "BinarySearchCourseWork\\Realizer.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BinarySearchCourseWork\\BinarySearchCourseWork\\Realizer.cs",
+              "RelativeToolTip": "BinarySearchCourseWork\\Realizer.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAUwCEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T18:19:53.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InfoForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BinarySearchCourseWork\\BinarySearchCourseWork\\Forms\\InfoForm.cs",
+              "RelativeDocumentMoniker": "BinarySearchCourseWork\\Forms\\InfoForm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BinarySearchCourseWork\\BinarySearchCourseWork\\Forms\\InfoForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]",
+              "RelativeToolTip": "BinarySearchCourseWork\\Forms\\InfoForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T17:56:54.118Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
